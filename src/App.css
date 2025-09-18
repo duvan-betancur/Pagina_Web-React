@@ -1,0 +1,246 @@
+body {
+  background-color: #f6f6f6;
+}
+
+.menu {
+  background-color: #f6f6f6;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 46px;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+ 
+}
+
+.menu li {
+  margin: 0;
+  margin-top: 10px;
+}
+
+.menu a {
+  display: flexbox;
+  padding: 15px 20px;
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+
+}
+
+.menu a:hover,
+.menu a:focus {
+  background-color: azure;
+  border-radius: 8px;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 760px) {
+  .menu ul {
+    flex-direction: column;
+  }
+  .menu a {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/**     PORTADA      */
+.titulo{
+  color: black;
+}
+.texto {
+  color: black;
+}
+
+h2{
+  text-align: center;
+}
+
+.boton1 {
+  position: relative;
+  display: inline-block;
+  padding: 8px 16px;
+  background: transparent; /* sin fondo */
+  border: none;            /* sin borde */
+  color: black;          /* azul */
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;   /* sin subrayado normal */
+  cursor: pointer;
+  margin-left: 700px;
+}
+
+.boton1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0; /* justo pegado al texto */
+  width: 0;
+  height: 2px;
+  background: black; /* color de la línea */
+  transition: width 0.3s ease;
+}
+
+.boton1:hover::after {
+  width: 100%; /* aparece la línea al hover */
+}
+
+.dama {
+  display: flex;
+  width: 100%; 
+  text-align: center;
+  justify-content: center;
+  object-fit: cover;
+}
+
+                       /**    CABALLERO     */
+.caballero {
+  display: flex;
+  width: 100%; 
+  text-align: center;
+  justify-content: center;
+
+}
+
+                    /**      CABALLEROS      */
+.card-group1 {
+  width: 55%;
+  display: flex;
+  width: 90%;
+  margin: 20px;
+  text-align: center;
+  justify-content: center;
+  margin-left: 70px;
+
+}
+
+
+
+.card-img-top1  {
+  width: 100%;
+}
+
+.card-group2 {
+  width: 55%;
+  display: flex;
+  width: 90%;
+  margin: 20px;
+  text-align: center;
+  justify-content: center;
+  margin-left: 70px;
+
+}
+
+.card-img-top2  {
+  width: 100%;
+}
+
+
+             /**   DAMA     */
+.card-group {
+  width: 100%;
+}
+
+#card-img {
+  width: 100%;
+  height: 100%;
+}
+
+
+              /**     DAMAS      */
+.card{
+  width: 20rem;
+  display: flex;
+
+}
+
+.card-group {
+  width: 90%;
+  margin: 20px;
+  text-align: center;
+  justify-content: center;
+  margin-left: 70px;
+}
+
+.card-title{
+  color: black;
+}
+
+.card-img-top {
+   width: 250px;
+}
+
+
+
+.ard-text {
+  color: black;
+}
+
+.card-body{
+  color: black;
+  height: 50%;
+}
+
+.card-img-top {
+  height: 450px;
+}
+
+
+/*   CONTACTO   */
+
+.contacto {
+  width: 50%;
+  height: 200px;
+  text-align: center;
+  margin-left: 360px;
+  margin-top: 100px;
+  
+}
+
+input {
+  width: 80%;
+  height: 50px;
+  margin-top: 10px;
+}
+
+.boton { 
+  width: 75%;
+  height: 35px;
+  border-radius: 5px;
+  margin-top: 10px;
+  
+}
+
+
+                /**     DESCUENTOS      */
+
+.descuento{
+  width: 100%;
+  height: 40px;
+  max-width: 540px;
+}
+.img-fluid  {
+  width: 100%;
+  height: 40px;
+  
+}
+#descuento {
+  width: 400%;
+  height: 400px;
+  
+}
+
+
+
+
+
+
+
